@@ -16,7 +16,7 @@ resources:
   - https://github.com/cert-manager/cert-manager/releases/download/v1.21.3/cert-manager.crds.yaml
 
   # CloudNativePG CRDs
-  - https://github.com/cloudnative-pg/cloudnative-pg/config/crd?ref=v1.30.1
+  - https://github.com/cloudnative-pg/cloudnative-pg/config/crd?ref=v1.30.2
 
   # kro CRDs. The release publishes none on their own, so each is read from
   # the tag's chart.
